@@ -17,7 +17,7 @@ Ankündigung auf Moodle (15.11.2026): 5 Fragen, nur aus diesen Moodle-Seiten (Ko
 - 1.4 Economic Sustainability
 - 2.1 Design
 - 2.2.2 Lifecycle Assessment
-- **4.1** (laut Korrektur, nicht nur 4.1.1). Im Repo liegt bisher nur 4.1.1 CE Business Models (Zuordnungsübung), der Rest von 4.1 fehlt noch.
+- **4.1** (laut Korrektur, nicht nur 4.1.1). Seitentext in `4.1 Sustainable Business Models.md` (2 der 6 BS8001-Modelle fehlen noch wegen Screenshot-Lücke), dazu 4.1.1 CE Business Models (Zuordnungsübung).
 
 Material: [`Sustainability (Landrum)/`](Sustainability%20(Landrum)/) (Seitentexte als .md, siehe README dort). Fragenformat noch unbekannt.
 
@@ -35,6 +35,6 @@ Material: [`Innovation (Planck)/`](Innovation%20(Planck)/) – Foliensätze Sess
 
 ## Offen
 
-- Restlicher Inhalt von Moodle-Seite 4.1 fehlt
+- Moodle-Seite 4.1: 2 der 6 BS8001-Modelle fehlen (Mittelteil der Seite)
 - Keine Übungsfragen oder Altklausuren vorhanden
 - Lernvorgehen noch nicht festgelegt
