@@ -10,14 +10,14 @@ Munich Business School, Fall 2026. Dozent:innen: Nancy Landrum (Sustainability),
 
 ## Teil 1: Sustainability (Nancy Landrum), 30 Punkte
 
-Ankündigung auf Moodle (15.11.2026): 5 Fragen, nur aus diesen Moodle-Seiten (Korrektur vom 21.11.2026: statt 4.1.1 gilt die ganze Seite 4.1):
+Ankündigung auf Moodle (15.11.2026): 5 Fragen, nur aus diesen Moodle-Seiten (Korrektur vom 21.11.2026: statt 4.1.1 gilt 4.1). Laut Mail von Landrum an Charlize (1.12.2026): **nur die genannte Seite selbst, nicht ihre Unterseiten**:
 
 - 1.2 Environmental Sustainability
 - 1.3 Social Sustainability
 - 1.4 Economic Sustainability
 - 2.1 Design
 - 2.2.2 Lifecycle Assessment
-- **4.1** (laut Korrektur, nicht nur 4.1.1). Seitentext in `4.1 Sustainable Business Models.md`, dazu 4.1.1 CE Business Models (Zuordnungsübung).
+- **4.1** Sustainable Business Models, Seitentext in `4.1 Sustainable Business Models.md`. 4.1.1 (Zuordnungsübung) ist eine Unterseite und damit laut Landrum **nicht** Prüfungsstoff.
 
 Material: [`Sustainability (Landrum)/`](Sustainability%20(Landrum)/) (Seitentexte als .md, siehe README dort). Fragenformat noch unbekannt.
 
